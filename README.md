@@ -1,0 +1,21 @@
+# Independent review of the personality description
+
+Review Personality_Description_Final.pdf as submitted. Compare it with Personality_Description_Draft.docx for content and formatting differences. Report findings without editing either file.
+
+1. Read the Fall 2026 student handout (file 5) first. It controls the grading criteria. Treat examples as illustrations. The submission summary below is secondary.
+2. Check every numerical claim against shampoo111.json, the scoring keys (file 4) and class statistics (file 3). Trace behavioral claims to item responses, including reverse scoring and counterexamples. Recalculate academic stress from the items and address the export discrepancy. The original workbooks are absent, so distinguish supplied empirical percentiles from independently verified calculations.
+3. Count words separately for each part. Inspect the rendered PDF for spacing, page breaks, anonymity and readability. Check the paragraph sequence, time frames, fairness and support for inferences.
+4. Check the application of Ellis against the handout and the lecture and textbook digests. These are summaries of course materials. Flag any claim that requires an unavailable original source.
+5. List issues by severity with page or paragraph, supporting evidence and the smallest useful correction. Separate requirements from stylistic preferences. Give a submission verdict. Avoid inventing point allocations.
+
+- **CourseWorks Assignment:** [`Personality Description Paper Submission`](https://courseworks2.columbia.edu/courses/248055/assignments/1687443)
+- **Due Date:** **Wednesday, December 16, 2026 at 11:59 PM ET** (available until Jan 6, 2027)
+- **Points & Weighting:** **20 points** (`Course assignments are not weighted` on CourseWorks; no Canvas rubric attached)
+- **Upload Format:** **`.pdf` ONLY** (`2` allowed attempts)
+- **Formatting & Voice:** Third person under a chosen pseudonym (not your real name — [`5. Student handout`](5.%20Student%20handout%20-%20personality%20description%20assignment.md)); **double-spaced lines** and habitual phrasing (*"tends"*, *"has a habit"*).
+
+### Required Essay Structure (Authoritative: Dec 4 Handout + Nov 30 TA Announcement by Albaraa Gebril)
+- **Part 1 — Data-based description (`800–1,000 words`):** Continuous third-person prose (**no headings, bullet points, or score tables**), **7 paragraphs** in exact order: (1) Big Five (`E → A → C → N → O`), (2) Self-esteem, (3) Attachment style (all 4 styles, noting a person can score high on >1), (4) Positive & negative affect (past week), (5) Academic stress (current circumstances), (6) Coping (strategies first, then coping flexibility — most changeable), (7) Closing observation connecting ≥2 blocks. Each paragraph makes a claim backed by scores and items. For every reported score, give: score, class mean (`M`), percentile (`pct_below`), and typical-range status (`M ± 1 SD`, reporting ≥2 typical scores). Translate items into plain behavioral statements (never quote items or name response options) and include non-fitting items with *although/yet*.
+  - **Four Rules:** (1) *Describe, don't diagnose* (no clinical labels); (2) *Class norms (`N = 212` volunteers, 57.5% women, mean age 23.4), not population norms* (low here may be average elsewhere); (3) *Treat short 2-item Brief COPE scales cautiously* (a single answer moves the score a long way; say so when relying on them); (4) *Disagreeing with a score is legitimate* if explained.
+- **Part 2 — Theoretical description (`400–600 words`):** Choose **ONE** of the 6 approved approaches (**Psychoanalytic, Neo-Freudian, Humanistic, Behavioral, Cognitive, Biological**). Keep the intro to **one paragraph** for an unfamiliar reader (what personality is, where it comes from, main concepts to be used). Remaining paragraphs apply named concepts **doing explanatory work** (not mere labeling, not repeating Part 1; questionnaire numbers aren't needed). Licensed inferences consistent with Part 1 are fine; avoid unsupported claims about childhood events, trauma, or pathology, and interpret with care.
+- **Grading focus:** Score-reading accuracy, fairness to the person, coherence between Parts 1 & 2 (describing a recognizable person), and writing quality (not graded on what the scores are).
